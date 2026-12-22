@@ -27,7 +27,7 @@
     "sass": "1.109.0",
     "sass-loader": "17.2.0",
     "style-loader": "4.0.0",
-    "webpack": "5.114.1",
+    "webpack": "5.114.2",
     "webpack-bundle-analyzer": "5.4.3",
     "webpack-cli": "7.3.3",
     "webpack-merge": "6.0.1"
